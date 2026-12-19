@@ -1,159 +1,237 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vientos | Paraguas y abanicos en Chimbote y Nuevo Chimbote</title>
-<meta name="description" content="Paraguas y abanicos para la garúa y el sol de Chimbote y Nuevo Chimbote. Compra fácil por WhatsApp.">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Helvetica,Arial,sans-serif;background:#fff;color:#111;line-height:1.5}
-a{color:inherit}
-.aviso{background:#111;color:#fff;text-align:center;font-size:.78rem;letter-spacing:1px;padding:10px}
-.aviso a{font-weight:bold}
-nav{display:flex;justify-content:space-between;align-items:center;padding:22px 5%;border-bottom:1px solid #ddd;flex-wrap:wrap;gap:10px}
-.logo{font-family:Georgia,"Times New Roman",serif;font-size:1.7rem;letter-spacing:10px;text-decoration:none}
-nav div a{font-size:.75rem;letter-spacing:2px;text-decoration:none;margin-left:22px;text-transform:uppercase}
-.ruta{padding:20px 5% 0;font-size:.7rem;letter-spacing:2px;color:#555;text-transform:uppercase}
-.producto{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;padding:24px 5% 60px;max-width:1200px;margin:0 auto}
-.fotos .grande{background:#f1eee9;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;font-size:7rem;color:#111;overflow:hidden}
-.fotos img{width:100%;height:100%;object-fit:cover}
-.mini{display:flex;gap:10px;margin-top:10px}
-.mini div{width:80px;height:80px;background:#f1eee9;display:flex;align-items:center;justify-content:center;font-size:1.8rem;border:1px solid #ddd;overflow:hidden}
-.mini img{width:100%;height:100%;object-fit:cover}
-.info h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:2rem;line-height:1.2}
-.marca{font-size:.85rem;color:#555;margin:6px 0 16px}
-.precio{font-size:1.3rem;margin-bottom:24px}
-.etq{font-size:.72rem;letter-spacing:2px;text-transform:uppercase;margin:18px 0 8px}
-.opciones{display:flex;gap:10px;flex-wrap:wrap}
-.op{padding:10px 20px;border:1px solid #bbb;background:#fff;cursor:pointer;font-size:.85rem;font-family:inherit}
-.op.activo{border:2px solid #111;font-weight:bold}
-.pedir{display:block;background:#111;color:#fff;text-align:center;text-decoration:none;padding:18px;letter-spacing:3px;font-size:.8rem;margin-top:28px;border:1px solid #111}
-.pedir:hover{background:#fff;color:#111}
-.detalles{margin-top:28px;border-top:1px solid #ddd}
-.detalles p{padding:14px 0;border-bottom:1px solid #ddd;font-size:.9rem;color:#444}
-.coleccion{padding:50px 5% 60px;max-width:1200px;margin:0 auto}
-.coleccion h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;text-align:center;font-size:1.7rem;letter-spacing:3px;margin-bottom:34px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px}
-.item{text-decoration:none;text-align:center}
-.item .img{background:#f1eee9;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;font-size:4rem;margin-bottom:12px;overflow:hidden}
-.item img{width:100%;height:100%;object-fit:cover}
-.item h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:1.05rem}
-.item p{color:#555;font-size:.9rem}
-.item span{display:inline-block;margin-top:8px;font-size:.7rem;letter-spacing:2px;border-bottom:1px solid #111;text-transform:uppercase}
-.faq{background:#f7f5f2;padding:50px 5%}
-.faq div{max-width:800px;margin:0 auto}
-.faq h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;text-align:center;letter-spacing:3px;margin-bottom:24px}
-details{border-bottom:1px solid #ccc;padding:14px 0}
-summary{cursor:pointer;font-weight:bold;font-size:.95rem}
-details p{margin-top:8px;color:#555;font-size:.9rem}
-footer{background:#111;color:#fff;text-align:center;padding:44px 20px}
-footer .logo{color:#fff;display:block;margin-bottom:12px}
-footer p{color:#bbb;font-size:.85rem;margin:5px 0}
-.flotante{position:fixed;right:16px;bottom:16px;background:#111;color:#fff;padding:14px 22px;text-decoration:none;border:2px solid #fff;border-radius:40px;z-index:9;font-size:.85rem;box-shadow:0 2px 10px rgba(0,0,0,.4)}
-@media(max-width:800px){.producto{grid-template-columns:1fr;gap:26px}nav div a{margin:0 14px 0 0}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VIENTOS</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #e4d9d3;
+      color: #111;
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Portada con efecto sticky y zoom al hacer scroll */
+    .portada {
+      height: 150vh;
+      height: 150svh;
+      position: relative;
+      background: #e4d9d3;
+    }
+
+    .fijo {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      height: 100svh;
+      overflow: hidden;
+      background: #e4d9d3;
+    }
+
+    .escena {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      height: 100%;
+      width: 75vh;
+      width: 75svh;
+      max-width: 100vw;
+      /* Punto de enfoque hacia el caballo */
+      transform-origin: 50% 42%;
+      transform: translateX(-50%) scale(1);
+      will-change: transform;
+    }
+
+    .escena img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Logo VIENTOS centrado y más grande */
+    .logo-fijo {
+      position: absolute;
+      left: 50%;
+      top: 48%;
+      transform: translate(-50%, -50%);
+      white-space: nowrap;
+      font-family: "Times New Roman", Times, serif;
+      color: #111;
+      font-size: min(22vw, 38vh);
+      font-size: min(22vw, 38svh);
+      line-height: 1;
+      letter-spacing: 0.03em;
+      pointer-events: none;
+      z-index: 3;
+      will-change: transform, top;
+    }
+
+    /* Botones de Paraguas y Abanicos */
+    .bandeja {
+      position: absolute;
+      left: 50%;
+      top: 64%;
+      transform: translateX(-50%);
+      display: flex;
+      justify-content: space-between;
+      gap: 40px;
+      width: min(82vw, 420px);
+      z-index: 4;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+
+    .bandeja.ver {
+      opacity: 1;
+    }
+
+    .bandeja a {
+      flex: 1;
+      max-width: 160px;
+      text-align: center;
+      background: rgba(17, 17, 17, 0.92);
+      color: #fff;
+      padding: 14px 10px;
+      font-size: 0.7rem;
+      letter-spacing: 2px;
+      text-decoration: none;
+      border: 1px solid #fff;
+      border-radius: 999px;
+      white-space: nowrap;
+      pointer-events: none;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .bandeja.ver a {
+      pointer-events: auto;
+    }
+
+    .bandeja a:hover {
+      background: #111;
+      transform: scale(1.03);
+    }
+
+    .entregas {
+      position: absolute;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 0.65rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #111;
+      background: rgba(228, 217, 211, 0.75);
+      padding: 6px 14px;
+      border-radius: 999px;
+      z-index: 3;
+      white-space: nowrap;
+    }
+
+    /* Secciones inferiores */
+    .seccion {
+      min-height: 100vh;
+      padding: 80px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      border-top: 1px solid rgba(17, 17, 17, 0.12);
+    }
+
+    .seccion h2 {
+      font-family: "Times New Roman", Times, serif;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: normal;
+      letter-spacing: 0.08em;
+      margin-bottom: 16px;
+    }
+
+    .seccion p {
+      max-width: 520px;
+      font-size: 0.9rem;
+      letter-spacing: 0.04em;
+      line-height: 1.6;
+      opacity: 0.8;
+    }
+  </style>
 </head>
 <body>
 
-<div class="aviso">Entregas en Chimbote y Nuevo Chimbote | <a href="https://wa.me/51918681561?text=Hola%20Vientos%2C%20quiero%20ver%20el%20cat%C3%A1logo">Pedir por WhatsApp</a></div>
+  <div class="portada" id="portada">
+    <div class="fijo">
+      <div class="escena" id="escena">
+        <img src="portada.jpg" alt="Portada Vientos" />
+      </div>
 
-<nav>
-<a class="logo" href="#">VIENTOS</a>
-<div><a href="#coleccion">Paraguas</a><a href="#coleccion">Abanicos</a><a href="#preguntas">Preguntas</a></div>
-</nav>
+      <div class="logo-fijo" id="logo">VIENTOS</div>
 
-<div class="ruta">Inicio / Paraguas / Doble Capa Anti-Sol</div>
+      <div class="bandeja" id="bandeja">
+        <a href="#paraguas">PARAGUAS</a>
+        <a href="#abanicos">ABANICOS</a>
+      </div>
 
-<div class="producto">
-<div class="fotos">
-<!-- Para poner tu foto: cambia la línea de abajo por <div class="grande"><img src="paraguas1.jpg" alt="Paraguas Doble Capa"></div> -->
-<div class="grande">☂</div>
-<div class="mini"><div>☂</div><div>☂</div><div>☂</div></div>
-</div>
+      <div class="entregas">Desliza para explorar</div>
+    </div>
+  </div>
 
-<div class="info">
-<h1>Paraguas Doble Capa Anti-Sol</h1>
-<div class="marca">Colección Vientos</div>
-<div class="precio">S/ 45.00</div>
+  <section class="seccion" id="paraguas">
+    <h2>PARAGUAS</h2>
+    <p>Colección de paraguas Vientos. Aquí puedes agregar tus productos, fotos y precios.</p>
+  </section>
 
-<div class="etq">Color: <span id="colorTxt">Negro</span></div>
-<div class="opciones" id="colores">
-<button class="op activo" data-v="Negro">Negro</button>
-<button class="op" data-v="Blanco">Blanco</button>
-</div>
+  <section class="seccion" id="abanicos">
+    <h2>ABANICOS</h2>
+    <p>Colección de abanicos Vientos. Aquí puedes agregar tus productos, fotos y precios.</p>
+  </section>
 
-<div class="etq">Tamaño: <span id="tamTxt">Mediano</span></div>
-<div class="opciones" id="tamanos">
-<button class="op activo" data-v="Mediano">Mediano</button>
-<button class="op" data-v="Grande">Grande</button>
-</div>
+  <script>
+    const portada = document.getElementById('portada');
+    const escena = document.getElementById('escena');
+    const bandeja = document.getElementById('bandeja');
+    const logo = document.getElementById('logo');
 
-<a class="pedir" id="pedir" href="#">PEDIR POR WHATSAPP</a>
+    function actualizarScroll() {
+      const rect = portada.getBoundingClientRect();
+      const scrollable = portada.offsetHeight - window.innerHeight;
+      const progreso = Math.min(Math.max(-rect.top / scrollable, 0), 1);
 
-<div class="detalles">
-<p>Protege del sol fuerte y de la garúa de Chimbote.</p>
-<p>Resistente al viento, ligero y fácil de llevar.</p>
-<p>Entrega en Chimbote y Nuevo Chimbote. Coordinamos el pago por WhatsApp.</p>
-</div>
-</div>
-</div>
+      // Ajuste de escala para detenerse en el encuadre del caballo
+      const escalaMax = 2.05;
+      const escala = 1 + progreso * (escalaMax - 1);
+      escena.style.transform = `translateX(-50%) scale(${escala})`;
 
-<div class="coleccion" id="coleccion">
-<h2>MÁS DE LA COLECCIÓN</h2>
-<div class="grid">
-<a class="item" href="https://wa.me/51918681561?text=Hola%20Vientos%2C%20quiero%20el%20paraguas%20Cl%C3%A1sico%20Negro">
-<div class="img">☂</div><h3>Paraguas Clásico Negro</h3><p>S/ 35.00</p><span>Pedir</span></a>
-<a class="item" href="https://wa.me/51918681561?text=Hola%20Vientos%2C%20quiero%20el%20paraguas%20Blanco%20Ligero">
-<div class="img">☂</div><h3>Paraguas Blanco Ligero</h3><p>S/ 30.00</p><span>Pedir</span></a>
-<a class="item" href="https://wa.me/51918681561?text=Hola%20Vientos%2C%20quiero%20el%20abanico%20Plegable%20Negro">
-<div class="img">❦</div><h3>Abanico Plegable Negro</h3><p>S/ 8.00</p><span>Pedir</span></a>
-<a class="item" href="https://wa.me/51918681561?text=Hola%20Vientos%2C%20quiero%20el%20abanico%20Blanco%20de%20Encaje">
-<div class="img">❦</div><h3>Abanico Blanco de Encaje</h3><p>S/ 10.00</p><span>Pedir</span></a>
-</div>
-</div>
+      // El logo se eleva ligeramente y se reduce un poco al hacer scroll
+      const topLogo = 48 - progreso * 18;
+      const escalaLogo = 1 - progreso * 0.25;
+      logo.style.top = `${topLogo}%`;
+      logo.style.transform = `translate(-50%, -50%) scale(${escalaLogo})`;
 
-<div class="faq" id="preguntas">
-<div>
-<h2>PREGUNTAS FRECUENTES</h2>
-<details><summary>¿Cómo compro?</summary><p>Elige el producto y toca "Pedir por WhatsApp". Se abre un chat con tu pedido escrito y coordinamos la entrega y el pago.</p></details>
-<details><summary>¿Entregan en Nuevo Chimbote?</summary><p>Sí, entregamos en Chimbote y Nuevo Chimbote. Escríbenos tu zona y te confirmamos el tiempo.</p></details>
-<details><summary>¿Venden por mayor?</summary><p>Sí, escríbenos por WhatsApp y te damos precio especial por cantidad.</p></details>
-</div>
-</div>
+      // Muestra los botones de Paraguas y Abanicos cuando el zoom está por terminar
+      if (progreso > 0.78) {
+        bandeja.classList.add('ver');
+      } else {
+        bandeja.classList.remove('ver');
+      }
+    }
 
-<footer>
-<span class="logo">VIENTOS</span>
-<p>Paraguas y abanicos · Chimbote y Nuevo Chimbote, Áncash</p>
-<p>WhatsApp: <a href="https://wa.me/51918681561">918 681 561</a></p>
-</footer>
-
-<a class="flotante" href="https://wa.me/51918681561?text=Hola%20Vientos%2C%20quiero%20hacer%20un%20pedido">WhatsApp</a>
-
-<script>
-var color="Negro",tam="Mediano";
-var boton=document.getElementById("pedir");
-function actualizar(){
-document.getElementById("colorTxt").textContent=color;
-document.getElementById("tamTxt").textContent=tam;
-var msg="Hola Vientos, quiero el paraguas Doble Capa Anti-Sol, color "+color+", tamaño "+tam;
-boton.href="https://wa.me/51918681561?text="+encodeURIComponent(msg);
-}
-function elegir(id,fn){
-var botones=document.getElementById(id).querySelectorAll(".op");
-botones.forEach(function(b){
-b.addEventListener("click",function(){
-botones.forEach(function(x){x.classList.remove("activo")});
-b.classList.add("activo");
-fn(b.getAttribute("data-v"));
-actualizar();
-});
-});
-}
-elegir("colores",function(v){color=v});
-elegir("tamanos",function(v){tam=v});
-actualizar();
-</script>
+    window.addEventListener('scroll', actualizarScroll, { passive: true });
+    window.addEventListener('resize', actualizarScroll);
+    actualizarScroll();
+  </script>
 
 </body>
 </html>
